@@ -1,0 +1,8 @@
+* Basic Usage
+#+BEGIN_SRC bash
+  roscore &
+  rosrun edu_rosehulman_aixprize pipeline edu.rosehulman.aixprize.pipeline.core.Controller
+#+END_SRC
+
+The =rosrun= will ask you to select which binary to use. Select one
+under the =bin/= folder.

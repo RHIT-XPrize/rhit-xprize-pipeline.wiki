@@ -21,3 +21,8 @@ setting up a workspace).
 
 Note that projects will be Gradle projects, and should be imported as
 such.
+* For Development
+Aside from the dependencies listed above, Eclipse features some very
+helpful plugins (described [[https://uima.apache.org/downloads/releaseDocs/2.2.2-incubating/docs/html/overview_and_setup/overview_and_setup.html#ugr.ovv.eclipse_setup][here]]) relating to UIMA development that
+help in creating the Descriptor XML files. While not technically
+required, it makes adding and modifying annotators much easier.

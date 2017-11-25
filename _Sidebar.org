@@ -1,0 +1,4 @@
+* Getting Started
+- [[https://github.com/RHIT-XPrize/rhit-xprize-pipeline/wiki/Installation][Installation]]
+- [[https://github.com/RHIT-XPrize/rhit-xprize-pipeline/wiki/Troubleshooting-&-FAQ][Troubleshooting & FAQ]]
+- [[https://github.com/RHIT-XPrize/rhit-xprize-pipeline/wiki/Usage][Sample Usage]]

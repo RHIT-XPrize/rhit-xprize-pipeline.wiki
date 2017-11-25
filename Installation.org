@@ -1,0 +1,23 @@
+* Dependencies
+- Java 1.8
+- ROS Indigo
+- UIMA
+- Gradle
+- ROSJava
+* Installation
+This repository is a ROS package, and as such should be cloned into
+your =catkin_ws/src= folder (see [[http://wiki.ros.org/catkin/Tutorials/create_a_workspace][this tutorial]] for information about
+setting up a workspace).
+
+#+BEGIN_SRC bash
+  cd catkin_ws/src
+  git clone https://github.com/RHIT-XPrize/rhit-xprize-pipeline edu_rosehulman_aixprize
+
+  cd ..
+  catkin_make
+
+  source catkin_ws/devel/setup.bash
+#+END_SRC
+
+Note that projects will be Gradle projects, and should be imported as
+such.

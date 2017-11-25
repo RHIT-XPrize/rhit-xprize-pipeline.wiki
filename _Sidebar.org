@@ -5,3 +5,4 @@
 - Adding Functionality
   - [[https://github.com/RHIT-XPrize/rhit-xprize-pipeline/wiki/Writing-a-Core-Annotator][Writing a Core Annotator]]
   - [[https://github.com/RHIT-XPrize/rhit-xprize-pipeline/wiki/Writing-an-External-Annotator.org][Writing an External Annotator]]
+    - [[https://github.com/RHIT-XPrize/rhit-xprize-pipeline/wiki/Http-Communication-Protocol][HTTP Communication Protocol]]
